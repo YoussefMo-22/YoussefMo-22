@@ -1,21 +1,11 @@
 # 👋 Hey, I'm Youssef Mohamed
 
-\<h3 align="center">
-&#x20; Front-End Developer | React.js & TypeScript | UI/UX
-\</h3>
+### Front-End Developer | React.js & TypeScript | UI/UX
 
-\<p align="center">
-&#x20; Building modern, scalable, and user-centered web experiences.
-\</p>
+Building modern, scalable, and user-centered web experiences.
 
-\<p align="center">
-&#x20; \<a href="[https://digital-narrative-youssef.vercel.app/](https://digital-narrative-youssef.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Work-6562ac?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Work-6562ac?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/YoussefMo-22](https://github.com/YoussefMo-22)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Work-6562ac?style=for-the-badge&logo=vercel&logoColor=white)](https://digital-narrative-youssef.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YoussefMo-22)
 
 ---
 
@@ -25,23 +15,20 @@ I'm a Front-End Developer specializing in **React.js, TypeScript, and modern web
 
 I enjoy transforming complex requirements into intuitive interfaces, scalable applications, and maintainable codebases.
 
-Currently, I work across web development, API integration, dashboard engineering, CMS solutions, and performance optimization.
-
 - 💼 **Front-End Developer Intern** at Otel Spider.
 - 🎓 **Web Design & Database Lecturer** at Cairo University.
 - ⚛️ Specialized in React.js, TypeScript, and modern frontend architecture.
 - 🧩 Experienced in dashboards, CMS platforms, API integration, and application optimization.
 - 🚀 Exploring Next.js, advanced backend development, and AI-powered applications.
-- 🌍 Based in Cairo, Egypt.
+- 🌍 Cairo, Egypt.
 
-**My philosophy:** Good software is not just about writing code. It's about creating experiences that work, scale, and make a difference.
+> Good software is not just about writing code. It's about creating experiences that work, scale, and make a difference.
 
 ---
 
 ## 💼 Professional Experience
 
 ### Front-End Developer Intern | Otel Spider
-
 `January 2026 – Present`
 
 - Developing and maintaining modern hospitality web applications.
@@ -52,7 +39,6 @@ Currently, I work across web development, API integration, dashboard engineering
 - Contributing to chatbot dashboard and marketing-related features.
 
 ### Web Design & Database Lecturer | Cairo University
-
 `February 2026 – Present`
 
 - Teaching HTML, CSS, and JavaScript fundamentals.
@@ -71,38 +57,34 @@ Currently, I work across web development, API integration, dashboard engineering
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap)" />
-\</p>
+![Frontend Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap)
 
 ### Backend & Database
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python)" />
-\</p>
+![Backend Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,python)
 
 ### Tools & Workflow
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm)
 
 ### Additional Technologies & Practices
 
-- **State Management:** Redux Toolkit, createAsyncThunk.
-- **Routing:** React Router.
-- **Internationalization:** i18next, Arabic RTL.
-- **UI/UX:** Responsive Design, Component-Based Design, Accessibility.
-- **Animation:** Framer Motion, GSAP.
-- **3D Web:** Three.js, React Three Fiber.
-- **Development:** REST APIs, Performance Optimization, Refactoring, Testing.
-- **Database:** SQL, Database Design, ERD, Normalization.
+| Category | Technologies |
+|---|---|
+| State Management | Redux Toolkit, createAsyncThunk |
+| Routing | React Router |
+| Internationalization | i18next, Arabic RTL |
+| UI/UX | Responsive Design, Component-Based Design, Accessibility |
+| Animation | Framer Motion, GSAP |
+| 3D Web | Three.js, React Three Fiber |
+| Development | REST APIs, Performance Optimization, Refactoring, Testing |
+| Database | SQL, Database Design, ERD, Normalization |
 
 ---
 
 ## 🚀 Featured Projects
 
-### ONS | أُنس — Wedding Venue Booking
+### 💍 ONS | أُنس — Wedding Venue Booking
 
 A bilingual wedding venue discovery and booking experience featuring some of Egypt's most remarkable historical locations.
 
@@ -113,9 +95,9 @@ A bilingual wedding venue discovery and booking experience featuring some of Egy
 
 **Stack:** React, TypeScript, Tailwind CSS, GSAP, Framer Motion, i18next.
 
-🔗 [Explore My Portfolio](https://digital-narrative-youssef.vercel.app/)
+🔗 [Explore Portfolio](https://digital-narrative-youssef.vercel.app/)
 
-### Lolacat — Sushi & Ramen Digital Menu
+### 🍣 Lolacat — Sushi & Ramen Digital Menu
 
 A bilingual digital restaurant menu designed to deliver a smooth and engaging QR-based ordering experience.
 
@@ -126,9 +108,9 @@ A bilingual digital restaurant menu designed to deliver a smooth and engaging QR
 
 **Stack:** React 18, TypeScript, Tailwind CSS, i18next.
 
-🔗 [Explore My Portfolio](https://digital-narrative-youssef.vercel.app/)
+🔗 [Explore Portfolio](https://digital-narrative-youssef.vercel.app/)
 
-### ZayaBot — Hospitality AI Chatbot
+### 🤖 ZayaBot — Hospitality AI Chatbot
 
 Contributing to a hospitality-focused AI chatbot platform and its web dashboard.
 
@@ -139,7 +121,7 @@ Contributing to a hospitality-focused AI chatbot platform and its web dashboard.
 
 🔗 [ZayaBot](https://www.zayabot.com/)
 
-### Otel Spider — Hospitality Technology
+### 🏨 Otel Spider — Hospitality Technology
 
 Working on hospitality technology solutions, hotel websites, dashboards, and CMS functionality.
 
@@ -159,25 +141,22 @@ Working on hospitality technology solutions, hotel websites, dashboards, and CMS
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YoussefMo-22&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YoussefMo-22\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-streak-stats.demolab.com?user=YoussefMo-22&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.demolab.com?user=YoussefMo-22\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YoussefMo-22&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<p align="center">
-&#x20; \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefMo-22&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefMo-22\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=YoussefMo-22&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefMo-22&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🎓 Certifications & Education
 
-- **B.Sc. — Cairo University**
-- **DEPI — React Web Developer Program**
-- **MCIT / NTI — MEAN Stack Web Developer Career Accelerator** (180 Hours, Final Score: 100%)
-- **Meta Front-End Professional Certificate — Coursework**
-- **ISO 21001 — Educational Organizations Management Systems**
-- **Figma UI/UX & Agile Development**
+- 🎓 **B.Sc. — Cairo University**
+- ⚛️ **DEPI — React Web Developer Program**
+- 🏅 **MCIT / NTI — MEAN Stack Web Developer Career Accelerator** (180 Hours, Final Score: 100%)
+- 📘 **Meta Front-End Professional Certificate** — Coursework
+- 📜 **ISO 21001 — Educational Organizations Management Systems**
+- 🎨 **Figma UI/UX & Agile Development**
 
 ---
 
@@ -195,8 +174,9 @@ Working on hospitality technology solutions, hotel websites, dashboards, and CMS
 
 I'm always interested in collaborating on meaningful projects, exchanging technical knowledge, and building useful products.
 
-\<p align="center">   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/YoussefMo-22](https://github.com/YoussefMo-22)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://digital-narrative-youssef.vercel.app/](https://digital-narrative-youssef.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Explore-6562ac?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-6562ac?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YoussefMo-22)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-6562ac?style=for-the-badge&logo=vercel&logoColor=white)](https://digital-narrative-youssef.vercel.app/)
 
-\<p align="center">
-&#x20; \<b>Building. Learning. Improving. One commit at a time. 🚀\</b>
-\</p>
+---
+
+**Building. Learning. Improving. One commit at a time. 🚀**
