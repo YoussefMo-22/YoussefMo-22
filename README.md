@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0a0f1e,45:0b2a3c,100:0e7490&section=header&text=Youssef%20Mohamed&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Front-End%20Developer%20%C2%B7%20React%20%26%20TypeScript%20%C2%B7%20UI%2FUX%20Engineering&descSize=18&descAlignY=56&animation=fadeIn" alt="Youssef Mohamed — Front-End Developer · React & TypeScript · UI/UX Engineering" width="100%" />
+  <img src="./assets/header.svg" alt="Youssef Mohamed — Front-End Developer · React & TypeScript · UI/UX Engineering · Cairo, Egypt" width="100%" />
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 <p align="center">
   <a href="https://youssef-mohamed-two.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-youssef--mohamed--two.vercel.app-0e7490?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0f1e" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Based_in-Cairo,_Egypt-0e7490?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0a0f1e" alt="Based in Cairo, Egypt" />
-  <img src="https://img.shields.io/badge/Status-Open_to_collaborate-f6b93b?style=for-the-badge&logo=handshake&logoColor=f6b93b&labelColor=0a0f1e" alt="Open to collaborate" />
+  <img src="https://img.shields.io/badge/Status-Open_to_collaborate-f6b93b?style=for-the-badge&logo=rocket&logoColor=f6b93b&labelColor=0a0f1e" alt="Open to collaborate" />
 </p>
 
 <p align="center">
@@ -151,5 +151,5 @@ I'm a **Front-End Developer** working where **engineering, design, and teaching*
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0e7490,60:0b2a3c,100:0a0f1e&section=footer&text=Build%20Better%20Together&fontSize=28&fontColor=f6b93b&fontAlignY=70&animation=twinkling" alt="Build Better Together" width="100%" />
+  <img src="./assets/footer.svg" alt="Build Better Together" width="100%" />
 </p>
