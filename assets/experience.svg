@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Experience: Otel Spider — Front-End Developer Intern (2026–present); Cairo University — Web Design &amp; Database Lecturer (2026–present); Millennium — Business Developer Intern (2025–2026); USAM — Front-End Developer, part-time (2024–2025)">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1a30"/>
+      <stop offset="100%" stop-color="#070b16"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowC"><stop offset="0%" stop-color="#22d3ee" stop-opacity=".22"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowG"><stop offset="0%" stop-color="#f6b93b" stop-opacity=".2"/><stop offset="100%" stop-color="#f6b93b" stop-opacity="0"/></radialGradient>
+    <clipPath id="clip"><rect width="576" height="236" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+
+    .in{opacity:0;animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+    @keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+    .c1{animation-delay:.1s}.c2{animation-delay:.35s}.c3{animation-delay:.6s}.c4{animation-delay:.85s}
+
+    .chip{opacity:0;animation:pop .5s ease-out forwards}
+    @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+    .comet{fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:12 88;animation:orbit 7s linear infinite}
+    @keyframes orbit{to{stroke-dashoffset:-100}}
+
+    .sweep{animation:sweep 6s ease-in-out infinite}
+    @keyframes sweep{0%{transform:translateX(-260px)}60%,100%{transform:translateX(860px)}}
+
+    .glow{animation:breathe 6s ease-in-out infinite}
+    @keyframes breathe{0%,100%{opacity:.6}50%{opacity:1}}
+
+    .pulse{animation:pulse 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.9)}}
+
+    .bar{transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) forwards;transform:scaleX(0)}
+    @keyframes grow{to{transform:scaleX(1)}}
+
+    @media (prefers-reduced-motion:reduce){
+      .in,.chip{opacity:1;animation:none}
+      .bar{transform:none;animation:none}
+      .comet,.sweep,.glow,.pulse{animation:none}
+    }
+  </style>
+
+  <!-- ═════════ Card 1 · Otel Spider ═════════ -->
+  <g transform="translate(12 12)">
+    <g class="in c1">
+      <g clip-path="url(#clip)">
+        <rect width="576" height="236" fill="url(#card)"/>
+        <circle class="glow" cx="520" cy="20" r="190" fill="url(#glowC)"/>
+        <rect class="sweep" x="0" y="-40" width="160" height="320" fill="url(#shine)" transform="skewX(-18)"/>
+      </g>
+      <rect x=".5" y=".5" width="575" height="235" rx="18" fill="none" stroke="#1e293b"/>
+      <rect class="comet" x=".5" y=".5" width="575" height="235" rx="18" pathLength="100" stroke="#22d3ee"/>
+
+      <rect x="28" y="28" width="52" height="52" rx="14" fill="url(#cyan)"/>
+      <text class="sans" x="54" y="61" text-anchor="middle" font-size="19" font-weight="800" fill="#0a0f1e">OS</text>
+      <text class="sans" x="96" y="51" font-size="22" font-weight="700" fill="#ffffff">Otel Spider</text>
+      <text class="sans" x="96" y="74" font-size="15" font-weight="600" fill="#22d3ee">Front-End Developer Intern</text>
+
+      <rect x="470" y="30" width="78" height="26" rx="13" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".5"/>
+      <circle class="pulse" cx="487" cy="43" r="4" fill="#4ade80"/>
+      <text class="mono" x="498" y="47.5" font-size="12" font-weight="700" fill="#4ade80">NOW</text>
+
+      <text class="mono" x="28" y="116" font-size="12.5" fill="#94a3b8" letter-spacing=".5">JAN 2026 — PRESENT  ·  HOSPITALITY TECH</text>
+      <rect class="bar" x="28" y="130" width="520" height="1.5" rx=".75" fill="url(#cyan)" opacity=".55" style="animation-delay:.9s"/>
+      <text class="sans" x="28" y="160" font-size="14.5" fill="#e2e8f0">Hotel websites, dashboards and the ZayaBot AI platform — built to scale.</text>
+
+      <g class="sans" font-size="12" font-weight="600" text-anchor="middle">
+        <g class="chip" style="animation-delay:1.1s"><rect x="28" y="182" width="133" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".35"/><text x="94.5" y="200" fill="#a5f3fc">React Components</text></g>
+        <g class="chip" style="animation-delay:1.2s"><rect x="171" y="182" width="85" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".35"/><text x="213.5" y="200" fill="#a5f3fc">REST APIs</text></g>
+        <g class="chip" style="animation-delay:1.3s"><rect x="266" y="182" width="133" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".35"/><text x="332.5" y="200" fill="#a5f3fc">CMS &amp; Dashboards</text></g>
+        <g class="chip" style="animation-delay:1.4s"><rect x="409" y="182" width="104" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".35"/><text x="461" y="200" fill="#a5f3fc">Performance</text></g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ═════════ Card 2 · Cairo University ═════════ -->
+  <g transform="translate(612 12)">
+    <g class="in c2">
+      <g clip-path="url(#clip)">
+        <rect width="576" height="236" fill="url(#card)"/>
+        <circle class="glow" cx="520" cy="20" r="190" fill="url(#glowG)" style="animation-delay:-2s"/>
+        <rect class="sweep" x="0" y="-40" width="160" height="320" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:1.5s"/>
+      </g>
+      <rect x=".5" y=".5" width="575" height="235" rx="18" fill="none" stroke="#1e293b"/>
+      <rect class="comet" x=".5" y=".5" width="575" height="235" rx="18" pathLength="100" stroke="#f6b93b" style="animation-delay:-1.75s"/>
+
+      <rect x="28" y="28" width="52" height="52" rx="14" fill="url(#gold)"/>
+      <text class="sans" x="54" y="61" text-anchor="middle" font-size="19" font-weight="800" fill="#0a0f1e">CU</text>
+      <text class="sans" x="96" y="51" font-size="22" font-weight="700" fill="#ffffff">Cairo University</text>
+      <text class="sans" x="96" y="74" font-size="15" font-weight="600" fill="#f6b93b">Web Design &amp; Database Lecturer</text>
+
+      <rect x="470" y="30" width="78" height="26" rx="13" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".5"/>
+      <circle class="pulse" cx="487" cy="43" r="4" fill="#4ade80" style="animation-delay:-.6s"/>
+      <text class="mono" x="498" y="47.5" font-size="12" font-weight="700" fill="#4ade80">NOW</text>
+
+      <text class="mono" x="28" y="116" font-size="12.5" fill="#94a3b8" letter-spacing=".5">FEB 2026 — PRESENT  ·  EDUCATION</text>
+      <rect class="bar" x="28" y="130" width="520" height="1.5" rx=".75" fill="url(#gold)" opacity=".55" style="animation-delay:1.15s"/>
+      <text class="sans" x="28" y="160" font-size="14.5" fill="#e2e8f0">Teaching first-time programmers to build for the web — and to model data.</text>
+
+      <g class="sans" font-size="12" font-weight="600" text-anchor="middle">
+        <g class="chip" style="animation-delay:1.35s"><rect x="28" y="182" width="126" height="28" rx="14" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="91" y="200" fill="#fde68a">HTML · CSS · JS</text></g>
+        <g class="chip" style="animation-delay:1.45s"><rect x="164" y="182" width="52" height="28" rx="14" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="190" y="200" fill="#fde68a">DOM</text></g>
+        <g class="chip" style="animation-delay:1.55s"><rect x="226" y="182" width="99" height="28" rx="14" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="275.5" y="200" fill="#fde68a">ER Modeling</text></g>
+        <g class="chip" style="animation-delay:1.65s"><rect x="335" y="182" width="52" height="28" rx="14" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="361" y="200" fill="#fde68a">SQL</text></g>
+        <g class="chip" style="animation-delay:1.75s"><rect x="397" y="182" width="112" height="28" rx="14" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="453" y="200" fill="#fde68a">Normalization</text></g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ═════════ Card 3 · Millennium ═════════ -->
+  <g transform="translate(12 272)">
+    <g class="in c3">
+      <g clip-path="url(#clip)">
+        <rect width="576" height="236" fill="url(#card)"/>
+        <circle class="glow" cx="520" cy="20" r="190" fill="url(#glowG)" style="animation-delay:-4s"/>
+        <rect class="sweep" x="0" y="-40" width="160" height="320" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:3s"/>
+      </g>
+      <rect x=".5" y=".5" width="575" height="235" rx="18" fill="none" stroke="#1e293b"/>
+      <rect class="comet" x=".5" y=".5" width="575" height="235" rx="18" pathLength="100" stroke="#f6b93b" style="animation-delay:-3.5s"/>
+
+      <rect x="28" y="28" width="52" height="52" rx="14" fill="url(#gold)"/>
+      <text class="sans" x="54" y="61" text-anchor="middle" font-size="19" font-weight="800" fill="#0a0f1e">MI</text>
+      <text class="sans" x="96" y="51" font-size="22" font-weight="700" fill="#ffffff">Millennium</text>
+      <text class="sans" x="96" y="74" font-size="15" font-weight="600" fill="#f6b93b">Business Developer Intern</text>
+
+      <rect x="436" y="30" width="112" height="26" rx="13" fill="#94a3b8" fill-opacity=".08" stroke="#94a3b8" stroke-opacity=".35"/>
+      <text class="mono" x="492" y="47.5" text-anchor="middle" font-size="12" font-weight="600" fill="#cbd5e1">2025 — 2026</text>
+
+      <text class="mono" x="28" y="116" font-size="12.5" fill="#94a3b8" letter-spacing=".5">NOV 2025 — JAN 2026  ·  BUSINESS</text>
+      <rect class="bar" x="28" y="130" width="520" height="1.5" rx=".75" fill="url(#gold)" opacity=".55" style="animation-delay:1.4s"/>
+      <text class="sans" x="28" y="160" font-size="14.5" fill="#e2e8f0">The business lens behind how I scope and prioritize front-end work.</text>
+
+      <g class="sans" font-size="12" font-weight="600" text-anchor="middle">
+        <g class="chip" style="animation-delay:1.6s"><rect x="28" y="182" width="133" height="28" rx="14" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="94.5" y="200" fill="#fde68a">Product Thinking</text></g>
+        <g class="chip" style="animation-delay:1.7s"><rect x="171" y="182" width="74" height="28" rx="14" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="208" y="200" fill="#fde68a">Scoping</text></g>
+        <g class="chip" style="animation-delay:1.8s"><rect x="255" y="182" width="119" height="28" rx="14" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="314.5" y="200" fill="#fde68a">Prioritization</text></g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ═════════ Card 4 · USAM ═════════ -->
+  <g transform="translate(612 272)">
+    <g class="in c4">
+      <g clip-path="url(#clip)">
+        <rect width="576" height="236" fill="url(#card)"/>
+        <circle class="glow" cx="520" cy="20" r="190" fill="url(#glowC)" style="animation-delay:-1s"/>
+        <rect class="sweep" x="0" y="-40" width="160" height="320" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:4.5s"/>
+      </g>
+      <rect x=".5" y=".5" width="575" height="235" rx="18" fill="none" stroke="#1e293b"/>
+      <rect class="comet" x=".5" y=".5" width="575" height="235" rx="18" pathLength="100" stroke="#22d3ee" style="animation-delay:-5.25s"/>
+
+      <rect x="28" y="28" width="52" height="52" rx="14" fill="url(#cyan)"/>
+      <text class="sans" x="54" y="61" text-anchor="middle" font-size="19" font-weight="800" fill="#0a0f1e">US</text>
+      <text class="sans" x="96" y="51" font-size="22" font-weight="700" fill="#ffffff">USAM</text>
+      <text class="sans" x="96" y="74" font-size="15" font-weight="600" fill="#22d3ee">Front-End Developer · Part-time</text>
+
+      <rect x="436" y="30" width="112" height="26" rx="13" fill="#94a3b8" fill-opacity=".08" stroke="#94a3b8" stroke-opacity=".35"/>
+      <text class="mono" x="492" y="47.5" text-anchor="middle" font-size="12" font-weight="600" fill="#cbd5e1">2024 — 2025</text>
+
+      <text class="mono" x="28" y="116" font-size="12.5" fill="#94a3b8" letter-spacing=".5">OCT 2024 — JUN 2025  ·  PRODUCTION</text>
+      <rect class="bar" x="28" y="130" width="520" height="1.5" rx=".75" fill="url(#cyan)" opacity=".55" style="animation-delay:1.65s"/>
+      <text class="sans" x="28" y="160" font-size="14.5" fill="#e2e8f0">Built and shipped front-end features in a live production role.</text>
+
+      <g class="sans" font-size="12" font-weight="600" text-anchor="middle">
+        <g class="chip" style="animation-delay:1.85s"><rect x="28" y="182" width="62" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".35"/><text x="59" y="200" fill="#a5f3fc">React</text></g>
+        <g class="chip" style="animation-delay:1.95s"><rect x="100" y="182" width="153" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".35"/><text x="176.5" y="200" fill="#a5f3fc">Production Features</text></g>
+        <g class="chip" style="animation-delay:2.05s"><rect x="263" y="182" width="80" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".35"/><text x="303" y="200" fill="#a5f3fc">Shipping</text></g>
+      </g>
+    </g>
+  </g>
+</svg>

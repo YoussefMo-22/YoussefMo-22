@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="492" viewBox="0 0 1200 492" role="img" aria-label="What I bring: Build — reusable React components, dashboards, CMS and REST integrations. Localize — English and Arabic RTL products with i18next. Explain — lecturer at Cairo University. Optimize — performance, refactoring and testing. Delight — GSAP, Framer Motion and Three.js. Think product — what problem does this solve before which library.">
+<defs>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f1a30"/><stop offset="100%" stop-color="#070b16"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0e7490"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fcd34d"/><stop offset="100%" stop-color="#d97706"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity=".06"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glowC"><stop offset="0%" stop-color="#22d3ee" stop-opacity=".2"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowG"><stop offset="0%" stop-color="#f6b93b" stop-opacity=".18"/><stop offset="100%" stop-color="#f6b93b" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#22d3ee" stroke-opacity=".07"/></pattern>
+<clipPath id="clip384x228"><rect width="384" height="228" rx="18"/></clipPath></defs>
+<style>
+  .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+  .in{opacity:0;animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+  .fade{opacity:0;animation:fade .6s ease-out forwards}
+  @keyframes fade{to{opacity:1}}
+  .chip{opacity:0;animation:pop .5s ease-out forwards}
+  @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .line{opacity:0;animation:type .45s ease-out forwards}
+  @keyframes type{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+  .comet{fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:12 88;animation:orbit 7s linear infinite}
+  @keyframes orbit{to{stroke-dashoffset:-100}}
+  .sweep{animation:sweep 6s ease-in-out infinite}
+  @keyframes sweep{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1300px)}}
+  .glow{animation:breathe 6s ease-in-out infinite}
+  @keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+  .pulse{animation:pulse 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.9)}}
+  .bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.2s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes grow{to{transform:scaleX(1)}}
+  .rise{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:risey 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes risey{to{transform:scaleY(1)}}
+  .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s cubic-bezier(.4,0,.2,1) forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .blink{animation:blink 1.1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .float{animation:float 6s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .nudge{animation:nudge 1.6s ease-in-out infinite}
+  @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+  .twinkle{animation:twinkle 3s ease-in-out infinite}
+  @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+  .scan{animation:scan 2.8s ease-in-out infinite alternate}
+  @keyframes scan{from{transform:translateY(0)}to{transform:translateY(84px)}}
+  .indet{animation:indet 2.4s ease-in-out infinite}
+  @keyframes indet{from{transform:translateX(-90px)}to{transform:translateX(480px)}}
+  .dots circle{animation:dot 1.2s ease-in-out infinite}
+  .dots circle:nth-child(2){animation-delay:.2s}.dots circle:nth-child(3){animation-delay:.4s}
+  @keyframes dot{0%,100%{opacity:.25}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){
+    .in,.fade,.chip,.line{opacity:1;animation:none}
+    .bar,.rise{transform:none;animation:none}
+    .draw{stroke-dashoffset:0;animation:none}
+    .comet,.sweep,.glow,.pulse,.blink,.float,.nudge,.twinkle,.scan,.indet,.dots circle{animation:none}
+  }
+</style>
+
+<g transform="translate(12 12)"><g class="in" style="animation-delay:0.1s">
+  <g clip-path="url(#clip384x228)">
+    <rect width="384" height="228" fill="url(#card)"/>
+    <circle class="glow" cx="334" cy="10" r="173" fill="url(#glowC)" style="animation-delay:-0.0s"/>
+    <rect class="sweep" x="0" y="-40" width="160" height="308" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:0.0s"/>
+  </g>
+  <rect x=".5" y=".5" width="383" height="227" rx="18" fill="none" stroke="#1e293b"/>
+  <rect class="comet" x=".5" y=".5" width="383" height="227" rx="18" pathLength="100" stroke="#22d3ee" style="animation-delay:-0.0s"/>
+  
+  <rect x="28" y="28" width="52" height="52" rx="14" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".4"/><g transform="translate(40 40) scale(1.17)" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="draw" pathLength="1" d="M4 4h7v7H4z" style="animation-delay:0.60s"/><path class="draw" pathLength="1" d="M13 4h7v7h-7z" style="animation-delay:0.75s"/><path class="draw" pathLength="1" d="M4 13h7v7H4z" style="animation-delay:0.90s"/><path class="draw" pathLength="1" d="M13 13h7v7h-7z" style="animation-delay:1.05s"/></g>
+  <text class="mono" x="356" y="48" text-anchor="end" font-size="13" font-weight="700" fill="#22d3ee" opacity=".7">01</text>
+  <text class="sans" x="28" y="110" font-size="21" font-weight="700" fill="#fff">Build</text>
+  <g class="sans" font-size="13.5" fill="#cbd5e1"><text x="28" y="138">Reusable React components, dashboards, CMS</text><text x="28" y="160">sites and REST integrations — structured so</text><text x="28" y="182">the next developer can extend with confidence.</text></g>
+  <rect class="bar" x="28" y="206" width="328" height="1.5" rx=".75" fill="url(#cyan)" opacity=".5" style="animation-delay:1.00s"/>
+</g></g>
+<g transform="translate(408 12)"><g class="in" style="animation-delay:0.25s">
+  <g clip-path="url(#clip384x228)">
+    <rect width="384" height="228" fill="url(#card)"/>
+    <circle class="glow" cx="334" cy="10" r="173" fill="url(#glowG)" style="animation-delay:-1.15s"/>
+    <rect class="sweep" x="0" y="-40" width="160" height="308" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:0.9s"/>
+  </g>
+  <rect x=".5" y=".5" width="383" height="227" rx="18" fill="none" stroke="#1e293b"/>
+  <rect class="comet" x=".5" y=".5" width="383" height="227" rx="18" pathLength="100" stroke="#f6b93b" style="animation-delay:-1.15s"/>
+  
+  <rect x="28" y="28" width="52" height="52" rx="14" fill="#f6b93b" fill-opacity=".12" stroke="#f6b93b" stroke-opacity=".4"/><g transform="translate(40 40) scale(1.17)" fill="none" stroke="#f6b93b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="draw" pathLength="1" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18z" style="animation-delay:0.75s"/><path class="draw" pathLength="1" d="M3 12h18" style="animation-delay:0.90s"/><path class="draw" pathLength="1" d="M12 3c3.5 3 3.5 15 0 18" style="animation-delay:1.05s"/><path class="draw" pathLength="1" d="M12 3c-3.5 3-3.5 15 0 18" style="animation-delay:1.20s"/></g>
+  <text class="mono" x="356" y="48" text-anchor="end" font-size="13" font-weight="700" fill="#f6b93b" opacity=".7">02</text>
+  <text class="sans" x="28" y="110" font-size="21" font-weight="700" fill="#fff">Localize</text>
+  <g class="sans" font-size="13.5" fill="#cbd5e1"><text x="28" y="138">English ↔ Arabic products with full RTL</text><text x="28" y="160">layouts and i18next pipelines that treat</text><text x="28" y="182">Arabic as a first-class experience.</text></g>
+  <rect class="bar" x="28" y="206" width="328" height="1.5" rx=".75" fill="url(#gold)" opacity=".5" style="animation-delay:1.15s"/>
+</g></g>
+<g transform="translate(804 12)"><g class="in" style="animation-delay:0.4s">
+  <g clip-path="url(#clip384x228)">
+    <rect width="384" height="228" fill="url(#card)"/>
+    <circle class="glow" cx="334" cy="10" r="173" fill="url(#glowC)" style="animation-delay:-2.3s"/>
+    <rect class="sweep" x="0" y="-40" width="160" height="308" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:1.8s"/>
+  </g>
+  <rect x=".5" y=".5" width="383" height="227" rx="18" fill="none" stroke="#1e293b"/>
+  <rect class="comet" x=".5" y=".5" width="383" height="227" rx="18" pathLength="100" stroke="#22d3ee" style="animation-delay:-2.3s"/>
+  
+  <rect x="28" y="28" width="52" height="52" rx="14" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".4"/><g transform="translate(40 40) scale(1.17)" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="draw" pathLength="1" d="M2 9l10-5 10 5-10 5z" style="animation-delay:0.90s"/><path class="draw" pathLength="1" d="M6 11v5c3.5 2.5 8.5 2.5 12 0v-5" style="animation-delay:1.05s"/><path class="draw" pathLength="1" d="M22 9v6" style="animation-delay:1.20s"/></g>
+  <text class="mono" x="356" y="48" text-anchor="end" font-size="13" font-weight="700" fill="#22d3ee" opacity=".7">03</text>
+  <text class="sans" x="28" y="110" font-size="21" font-weight="700" fill="#fff">Explain</text>
+  <g class="sans" font-size="13.5" fill="#cbd5e1"><text x="28" y="138">I lecture Web Design &amp; Databases at Cairo</text><text x="28" y="160">University — so my code, docs and PRs are</text><text x="28" y="182">written for people, not just compilers.</text></g>
+  <rect class="bar" x="28" y="206" width="328" height="1.5" rx=".75" fill="url(#cyan)" opacity=".5" style="animation-delay:1.30s"/>
+</g></g>
+<g transform="translate(12 252)"><g class="in" style="animation-delay:0.5499999999999999s">
+  <g clip-path="url(#clip384x228)">
+    <rect width="384" height="228" fill="url(#card)"/>
+    <circle class="glow" cx="334" cy="10" r="173" fill="url(#glowG)" style="animation-delay:-3.4499999999999997s"/>
+    <rect class="sweep" x="0" y="-40" width="160" height="308" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:2.7s"/>
+  </g>
+  <rect x=".5" y=".5" width="383" height="227" rx="18" fill="none" stroke="#1e293b"/>
+  <rect class="comet" x=".5" y=".5" width="383" height="227" rx="18" pathLength="100" stroke="#f6b93b" style="animation-delay:-3.4499999999999997s"/>
+  
+  <rect x="28" y="28" width="52" height="52" rx="14" fill="#f6b93b" fill-opacity=".12" stroke="#f6b93b" stroke-opacity=".4"/><g transform="translate(40 40) scale(1.17)" fill="none" stroke="#f6b93b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="draw" pathLength="1" d="M13 2L4 14h7l-1 8 9-12h-7z" style="animation-delay:1.05s"/></g>
+  <text class="mono" x="356" y="48" text-anchor="end" font-size="13" font-weight="700" fill="#f6b93b" opacity=".7">04</text>
+  <text class="sans" x="28" y="110" font-size="21" font-weight="700" fill="#fff">Optimize</text>
+  <g class="sans" font-size="13.5" fill="#cbd5e1"><text x="28" y="138">Performance passes, refactoring and testing</text><text x="28" y="160">workflows that make apps faster and</text><text x="28" y="182">codebases calmer.</text></g>
+  <rect class="bar" x="28" y="206" width="328" height="1.5" rx=".75" fill="url(#gold)" opacity=".5" style="animation-delay:1.45s"/>
+</g></g>
+<g transform="translate(408 252)"><g class="in" style="animation-delay:0.7s">
+  <g clip-path="url(#clip384x228)">
+    <rect width="384" height="228" fill="url(#card)"/>
+    <circle class="glow" cx="334" cy="10" r="173" fill="url(#glowC)" style="animation-delay:-4.6s"/>
+    <rect class="sweep" x="0" y="-40" width="160" height="308" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:3.6s"/>
+  </g>
+  <rect x=".5" y=".5" width="383" height="227" rx="18" fill="none" stroke="#1e293b"/>
+  <rect class="comet" x=".5" y=".5" width="383" height="227" rx="18" pathLength="100" stroke="#22d3ee" style="animation-delay:-4.6s"/>
+  
+  <rect x="28" y="28" width="52" height="52" rx="14" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".4"/><g transform="translate(40 40) scale(1.17)" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="draw" pathLength="1" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z" style="animation-delay:1.20s"/></g>
+  <text class="mono" x="356" y="48" text-anchor="end" font-size="13" font-weight="700" fill="#22d3ee" opacity=".7">05</text>
+  <text class="sans" x="28" y="110" font-size="21" font-weight="700" fill="#fff">Delight</text>
+  <g class="sans" font-size="13.5" fill="#cbd5e1"><text x="28" y="138">Motion with purpose using GSAP and Framer</text><text x="28" y="160">Motion, plus 3D on the web with Three.js</text><text x="28" y="182">and React Three Fiber.</text></g>
+  <rect class="bar" x="28" y="206" width="328" height="1.5" rx=".75" fill="url(#cyan)" opacity=".5" style="animation-delay:1.60s"/>
+</g></g>
+<g transform="translate(804 252)"><g class="in" style="animation-delay:0.85s">
+  <g clip-path="url(#clip384x228)">
+    <rect width="384" height="228" fill="url(#card)"/>
+    <circle class="glow" cx="334" cy="10" r="173" fill="url(#glowG)" style="animation-delay:-5.75s"/>
+    <rect class="sweep" x="0" y="-40" width="160" height="308" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:4.5s"/>
+  </g>
+  <rect x=".5" y=".5" width="383" height="227" rx="18" fill="none" stroke="#1e293b"/>
+  <rect class="comet" x=".5" y=".5" width="383" height="227" rx="18" pathLength="100" stroke="#f6b93b" style="animation-delay:-5.75s"/>
+  
+  <rect x="28" y="28" width="52" height="52" rx="14" fill="#f6b93b" fill-opacity=".12" stroke="#f6b93b" stroke-opacity=".4"/><g transform="translate(40 40) scale(1.17)" fill="none" stroke="#f6b93b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="draw" pathLength="1" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18z" style="animation-delay:1.35s"/><path class="draw" pathLength="1" d="M12 7a5 5 0 1 0 0 10a5 5 0 1 0 0-10z" style="animation-delay:1.50s"/><path class="draw" pathLength="1" d="M12 11a1 1 0 1 0 0 2a1 1 0 1 0 0-2z" style="animation-delay:1.65s"/></g>
+  <text class="mono" x="356" y="48" text-anchor="end" font-size="13" font-weight="700" fill="#f6b93b" opacity=".7">06</text>
+  <text class="sans" x="28" y="110" font-size="21" font-weight="700" fill="#fff">Think product</text>
+  <g class="sans" font-size="13.5" fill="#cbd5e1"><text x="28" y="138">Business development taught me to ask</text><text x="28" y="160">“What problem does this solve?” before</text><text x="28" y="182">“Which library?”</text></g>
+  <rect class="bar" x="28" y="206" width="328" height="1.5" rx=".75" fill="url(#gold)" opacity=".5" style="animation-delay:1.75s"/>
+</g></g>
+</svg>

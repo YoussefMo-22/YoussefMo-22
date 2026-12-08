@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350" role="img" aria-label="Otel Spider — hospitality technology. Dynamic hotel websites, templates, APIs, dashboards and performance.">
+<defs>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f1a30"/><stop offset="100%" stop-color="#070b16"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0e7490"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fcd34d"/><stop offset="100%" stop-color="#d97706"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fff" stop-opacity="0"/><stop offset="50%" stop-color="#fff" stop-opacity=".06"/><stop offset="100%" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glowC"><stop offset="0%" stop-color="#22d3ee" stop-opacity=".2"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowG"><stop offset="0%" stop-color="#f6b93b" stop-opacity=".18"/><stop offset="100%" stop-color="#f6b93b" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#22d3ee" stroke-opacity=".07"/></pattern>
+<clipPath id="clip600x350"><rect width="600" height="350" rx="18"/></clipPath><clipPath id="pv"><path d="M18 0h564a18 18 0 0 1 18 18V166H0V18A18 18 0 0 1 18 0z"/></clipPath></defs>
+<style>
+  .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace}
+  .in{opacity:0;animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+  .fade{opacity:0;animation:fade .6s ease-out forwards}
+  @keyframes fade{to{opacity:1}}
+  .chip{opacity:0;animation:pop .5s ease-out forwards}
+  @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .line{opacity:0;animation:type .45s ease-out forwards}
+  @keyframes type{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+  .comet{fill:none;stroke-width:2;stroke-linecap:round;stroke-dasharray:12 88;animation:orbit 7s linear infinite}
+  @keyframes orbit{to{stroke-dashoffset:-100}}
+  .sweep{animation:sweep 6s ease-in-out infinite}
+  @keyframes sweep{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1300px)}}
+  .glow{animation:breathe 6s ease-in-out infinite}
+  @keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+  .pulse{animation:pulse 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.9)}}
+  .bar{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.2s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes grow{to{transform:scaleX(1)}}
+  .rise{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:risey 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes risey{to{transform:scaleY(1)}}
+  .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s cubic-bezier(.4,0,.2,1) forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .blink{animation:blink 1.1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .float{animation:float 6s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  .nudge{animation:nudge 1.6s ease-in-out infinite}
+  @keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+  .twinkle{animation:twinkle 3s ease-in-out infinite}
+  @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+  .scan{animation:scan 2.8s ease-in-out infinite alternate}
+  @keyframes scan{from{transform:translateY(0)}to{transform:translateY(84px)}}
+  .indet{animation:indet 2.4s ease-in-out infinite}
+  @keyframes indet{from{transform:translateX(-90px)}to{transform:translateX(480px)}}
+  .dots circle{animation:dot 1.2s ease-in-out infinite}
+  .dots circle:nth-child(2){animation-delay:.2s}.dots circle:nth-child(3){animation-delay:.4s}
+  @keyframes dot{0%,100%{opacity:.25}50%{opacity:1}}
+  @media (prefers-reduced-motion:reduce){
+    .in,.fade,.chip,.line{opacity:1;animation:none}
+    .bar,.rise{transform:none;animation:none}
+    .draw{stroke-dashoffset:0;animation:none}
+    .comet,.sweep,.glow,.pulse,.blink,.float,.nudge,.twinkle,.scan,.indet,.dots circle{animation:none}
+  }
+</style>
+
+<g transform="translate(0 0)"><g class="in" style="animation-delay:0.1s">
+  <g clip-path="url(#clip600x350)">
+    <rect width="600" height="350" fill="url(#card)"/>
+    <circle class="glow" cx="550" cy="10" r="200" fill="url(#glowG)" style="animation-delay:-1.5s"/>
+    <rect class="sweep" x="0" y="-40" width="160" height="430" fill="url(#shine)" transform="skewX(-18)" style="animation-delay:1s"/>
+  </g>
+  <rect x=".5" y=".5" width="599" height="349" rx="18" fill="none" stroke="#1e293b"/>
+  <rect class="comet" x=".5" y=".5" width="599" height="349" rx="18" pathLength="100" stroke="#f6b93b" style="animation-delay:-1.5s"/>
+  
+  <g clip-path="url(#pv)">
+    <rect width="600" height="166" fill="#081022"/>
+    <rect width="600" height="166" fill="url(#grid)"/>
+    <rect class="rise" x="60" y="110" width="22" height="40" rx="4" fill="url(#gold)" opacity=".85" style="animation-delay:0.4s"/><rect class="rise" x="94" y="86" width="22" height="64" rx="4" fill="url(#gold)" opacity=".85" style="animation-delay:0.5s"/><rect class="rise" x="128" y="98" width="22" height="52" rx="4" fill="url(#gold)" opacity=".85" style="animation-delay:0.6s"/><rect class="rise" x="162" y="66" width="22" height="84" rx="4" fill="url(#gold)" opacity=".85" style="animation-delay:0.7s"/><rect class="rise" x="196" y="80" width="22" height="70" rx="4" fill="url(#gold)" opacity=".85" style="animation-delay:0.8s"/><rect class="rise" x="230" y="50" width="22" height="100" rx="4" fill="url(#gold)" opacity=".85" style="animation-delay:0.9s"/><rect class="rise" x="264" y="58" width="22" height="92" rx="4" fill="url(#gold)" opacity=".85" style="animation-delay:1.0s"/>
+  <path class="draw" pathLength="1" d="M330 120 C370 110 380 70 420 80 S470 50 500 60 S540 30 560 34" fill="none" stroke="#f6b93b" stroke-width="2.2" style="animation-delay:.9s"/>
+  <g class="chip" style="animation-delay:1.4s"><rect x="330" y="26" width="110" height="30" rx="8" fill="#0b1426" stroke="#1e293b"/>
+  <circle cx="346" cy="41" r="4" fill="#4ade80"/><rect x="358" y="37" width="66" height="8" rx="4" fill="#cbd5e1" opacity=".5"/></g>
+  </g>
+  <line x1="0" y1="166" x2="600" y2="166" stroke="#1e293b"/>
+  <text class="mono" x="28" y="198" font-size="11.5" font-weight="700" fill="#f6b93b" letter-spacing="1.2">HOSPITALITY TECHNOLOGY</text>
+  <text class="sans" x="28" y="230" font-size="26" font-weight="800" fill="#fff">Otel Spider</text>
+  <g class="nudge"><text class="sans" x="572" y="228" text-anchor="end" font-size="13.5" font-weight="700" fill="#f6b93b">otelspider.com →</text></g>
+  <g class="sans" font-size="14" fill="#cbd5e1"><text x="28" y="256">Dynamic hotel websites, reusable templates, API-driven features,</text><text x="28" y="277">dashboards and performance improvements.</text></g>
+  <g class="sans" font-size="11.5" font-weight="600"><g class="chip" style="animation-delay:1.20s"><rect x="28" y="300" width="60" height="26" rx="13.0" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="58.0" y="317.3" text-anchor="middle" fill="#fde68a">React</text></g><g class="chip" style="animation-delay:1.30s"><rect x="95" y="300" width="88" height="26" rx="13.0" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="139.0" y="317.3" text-anchor="middle" fill="#fde68a">Templates</text></g><g class="chip" style="animation-delay:1.40s"><rect x="190" y="300" width="54" height="26" rx="13.0" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="217.0" y="317.3" text-anchor="middle" fill="#fde68a">APIs</text></g><g class="chip" style="animation-delay:1.50s"><rect x="251" y="300" width="102" height="26" rx="13.0" fill="#f6b93b" fill-opacity=".1" stroke="#f6b93b" stroke-opacity=".35"/><text x="302.0" y="317.3" text-anchor="middle" fill="#fde68a">Performance</text></g></g>
+</g></g>
+</svg>
