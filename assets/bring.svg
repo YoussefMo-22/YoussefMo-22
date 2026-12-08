@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="492" viewBox="0 0 1200 492" role="img" aria-label="What I bring: Build — reusable React components, dashboards, CMS and REST integrations. Localize — English and Arabic RTL products with i18next. Explain — lecturer at Cairo University. Optimize — performance, refactoring and testing. Delight — GSAP, Framer Motion and Three.js. Think product — what problem does this solve before which library.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="492" viewBox="0 0 1200 492" role="img" aria-label="What I bring: Build full-stack — React front ends, Node.js &amp; Express APIs, MongoDB and SQL data. Localize — English and Arabic RTL products with i18next. Explain — lecturer at Cairo University. Optimize — performance, refactoring and testing. Delight — GSAP, Framer Motion and Three.js. Think product — what problem does this solve before which library.">
 <defs>
   <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f1a30"/><stop offset="100%" stop-color="#070b16"/></linearGradient>
   <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0e7490"/></linearGradient>
@@ -67,8 +67,8 @@
   
   <rect x="28" y="28" width="52" height="52" rx="14" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".4"/><g transform="translate(40 40) scale(1.17)" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="draw" pathLength="1" d="M4 4h7v7H4z" style="animation-delay:0.60s"/><path class="draw" pathLength="1" d="M13 4h7v7h-7z" style="animation-delay:0.75s"/><path class="draw" pathLength="1" d="M4 13h7v7H4z" style="animation-delay:0.90s"/><path class="draw" pathLength="1" d="M13 13h7v7h-7z" style="animation-delay:1.05s"/></g>
   <text class="mono" x="356" y="48" text-anchor="end" font-size="13" font-weight="700" fill="#22d3ee" opacity=".7">01</text>
-  <text class="sans" x="28" y="110" font-size="21" font-weight="700" fill="#fff">Build</text>
-  <g class="sans" font-size="13.5" fill="#cbd5e1"><text x="28" y="138">Reusable React components, dashboards, CMS</text><text x="28" y="160">sites and REST integrations — structured so</text><text x="28" y="182">the next developer can extend with confidence.</text></g>
+  <text class="sans" x="28" y="110" font-size="21" font-weight="700" fill="#fff">Build full-stack</text>
+  <g class="sans" font-size="13.5" fill="#cbd5e1"><text x="28" y="138">End-to-end web apps — React front ends,</text><text x="28" y="160">Node.js &amp; Express APIs, MongoDB and SQL</text><text x="28" y="182">data, structured so others can extend them.</text></g>
   <rect class="bar" x="28" y="206" width="328" height="1.5" rx=".75" fill="url(#cyan)" opacity=".5" style="animation-delay:1.00s"/>
 </g></g>
 <g transform="translate(408 12)"><g class="in" style="animation-delay:0.25s">

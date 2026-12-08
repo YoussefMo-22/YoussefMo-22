@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Youssef Mohamed — Front-End Developer · React &amp; TypeScript · UI/UX Engineering · Cairo, Egypt · Build Better Together">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Youssef Mohamed — Full-Stack Web Developer · React &amp; Node.js · TypeScript · Cairo, Egypt · Build Better Together">
 <defs>
   <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f1a30"/><stop offset="100%" stop-color="#070b16"/></linearGradient>
   <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0e7490"/></linearGradient>
@@ -72,7 +72,7 @@
   <rect class="rise" x="52" y="66" width="5" height="150" rx="2.5" fill="url(#cyan)" style="animation-delay:.2s"/>
   <text class="mono fade" x="80" y="88" font-size="16" fill="#f6b93b" style="animation-delay:.3s">// hello, world — I’m</text>
   <g class="line" style="animation-delay:.55s"><text class="sans" x="78" y="156" font-size="68" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Youssef Mohamed</text></g>
-  <g class="line" style="animation-delay:.85s"><text class="sans" x="80" y="196" font-size="22" fill="#e2e8f0">Front-End Developer <tspan fill="#22d3ee">·</tspan> React &amp; TypeScript <tspan fill="#22d3ee">·</tspan> UI/UX Engineering</text></g>
+  <g class="line" style="animation-delay:.85s"><text class="sans" x="80" y="196" font-size="22" fill="#e2e8f0">Full-Stack Web Developer <tspan fill="#22d3ee">·</tspan> React &amp; Node.js <tspan fill="#22d3ee">·</tspan> TypeScript</text></g>
   <g class="chip" style="animation-delay:1.2s">
     <rect x="80" y="216" width="250" height="32" rx="16" fill="#4ade80" fill-opacity=".1" stroke="#4ade80" stroke-opacity=".45"/>
     <circle class="pulse" cx="100" cy="232" r="4.5" fill="#4ade80"/>

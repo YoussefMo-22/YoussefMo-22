@@ -9,12 +9,12 @@
 </p>
 
 <p align="center">
-  <img src="./assets/header.svg" alt="Youssef Mohamed — Front-End Developer · React & TypeScript · UI/UX Engineering · Cairo, Egypt" width="100%" />
+  <img src="./assets/header.svg" alt="Youssef Mohamed — Full-Stack Web Developer · React & Node.js · TypeScript · Cairo, Egypt" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://youssef-mohamed-two.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&height=40&lines=I+turn+complex+requirements+into+intuitive+interfaces.;React+%C2%B7+TypeScript+%C2%B7+Tailwind+%C2%B7+Redux+Toolkit;Bilingual+products+%E2%80%94+English+%26+Arabic+RTL;Teaching+the+web+at+Cairo+University;Build+Better+Together." alt="I turn complex requirements into intuitive interfaces." />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&height=40&lines=Full-stack+web+apps+%E2%80%94+from+UI+to+API+to+database.;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+Express+%C2%B7+MongoDB;I+turn+complex+requirements+into+intuitive+products.;Bilingual+products+%E2%80%94+English+%26+Arabic+RTL;Teaching+the+web+at+Cairo+University;Build+Better+Together." alt="Full-stack web apps — from UI to API to database." />
   </a>
 </p>
 
@@ -32,10 +32,10 @@
 
 ## 01 &nbsp;/&nbsp; About
 
-I'm a **Front-End Developer** working where **engineering, design, and teaching** meet. I build React & TypeScript products that are easy to use, easy to maintain, and ready to grow — and every week I teach the same fundamentals to students writing their very first line of code.
+I'm a **Full-Stack Web Developer** working where **engineering, design, and teaching** meet. I build complete web products — **React & Next.js** interfaces, **Node.js & Express** APIs, and **MongoDB / SQL** data layers — that are easy to use, easy to maintain, and ready to grow — and every week I teach the same fundamentals to students writing their very first line of code.
 
 <p align="center">
-  <img src="./assets/about.svg" alt="profile.ts — role: Front-End Developer; based in Cairo, Egypt; stack: React, TypeScript, Tailwind, Redux; strengths: dashboards & CMS, Arabic RTL + i18n, motion UI; exploring: Next.js, Node.js, AI-powered apps; principle: Build Better Together. Quote: If I can't explain it simply, I haven't built it simply. Engineer, Educator, Builder." width="100%" />
+  <img src="./assets/about.svg" alt="profile.ts — role: Full-Stack Web Developer; based in Cairo, Egypt; frontend: React, Next.js, TypeScript, Tailwind; backend: Node.js, Express, REST APIs; data: MongoDB, MySQL, SQL, Redux Toolkit; strengths: dashboards & CMS, Arabic RTL + i18n, motion UI; principle: Build Better Together. Quote: If I can&#39;t explain it simply, I haven&#39;t built it simply. Engineer, Educator, Builder." width="100%" />
 </p>
 
 <br/>
@@ -43,7 +43,7 @@ I'm a **Front-End Developer** working where **engineering, design, and teaching*
 ## 02 &nbsp;/&nbsp; What I bring
 
 <p align="center">
-  <img src="./assets/bring.svg" alt="What I bring — Build: reusable React components, dashboards, CMS and REST integrations. Localize: English and Arabic RTL with i18next. Explain: lecturer at Cairo University. Optimize: performance, refactoring and testing. Delight: GSAP, Framer Motion, Three.js. Think product: what problem does this solve before which library." width="100%" />
+  <img src="./assets/bring.svg" alt="What I bring — Build full-stack: React front ends, Node.js & Express APIs, MongoDB and SQL data. Localize: English and Arabic RTL with i18next. Explain: lecturer at Cairo University. Optimize: performance, refactoring and testing. Delight: GSAP, Framer Motion, Three.js. Think product: what problem does this solve before which library." width="100%" />
 </p>
 
 <br/>
@@ -105,7 +105,7 @@ I'm a **Front-End Developer** working where **engineering, design, and teaching*
 </p>
 
 <p align="center">
-  <img src="./assets/toolkit.svg" alt="Craft — State & data: Redux Toolkit, createAsyncThunk, REST APIs, React Router. Localization: i18next, Arabic RTL layouts, bilingual content. Motion & 3D: GSAP, Framer Motion, Three.js, React Three Fiber. UI/UX: responsive systems, accessibility, component design, Figma. Engineering: performance, refactoring, testing, SQL & ER modeling." width="100%" />
+  <img src="./assets/toolkit.svg" alt="Toolkit — Frontend: React, Next.js, TypeScript, Tailwind CSS. Backend: Node.js, Express, REST APIs, MEAN stack. Data & state: MongoDB, MySQL & SQL, ER modeling, Redux Toolkit. Localization: i18next, Arabic RTL. Motion & 3D: GSAP, Framer Motion, Three.js, React Three Fiber. Quality & UX: responsive UI, accessibility, performance, testing." width="100%" />
 </p>
 
 <br/>
