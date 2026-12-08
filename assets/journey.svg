@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="Career journey timeline">
+  <style>
+    .sans{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif}
+    .mono{font-family:'Fira Code','JetBrains Mono',Consolas,monospace}
+    .track{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s cubic-bezier(.6,0,.2,1) forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    .node{opacity:0;transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.3,1.6,.5,1) forwards}
+    @keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+    .card{opacity:0;animation:up .6s ease-out forwards}
+    @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:ring 2s ease-out 3s infinite}
+    @keyframes ring{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(2.6)}}
+    .t{fill:#e2e8f0;font-size:16px;font-weight:700}
+    .r{fill:#94a3b8;font-size:13px}
+    .d{fill:#f6b93b;font-size:12px}
+  </style>
+  <rect x=".5" y=".5" width="999" height="269" rx="16" fill="#0a0f1e" stroke="#22d3ee" stroke-opacity=".45"/>
+  <text x="30" y="38" class="mono" fill="#64748b" font-size="13">git log --career --graph</text>
+
+  <defs>
+    <linearGradient id="tr" gradientUnits="userSpaceOnUse" x1="70" y1="0" x2="930" y2="0"><stop offset="0%" stop-color="#1e3a5f"/><stop offset="100%" stop-color="#f6b93b"/></linearGradient>
+  </defs>
+  <path class="track" d="M70 135 H930" stroke="url(#tr)" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+  <!-- 1: USAM -->
+  <circle class="node" style="animation-delay:.4s" cx="130" cy="135" r="9" fill="#1e3a5f" stroke="#f6b93b" stroke-width="2"/>
+  <g class="card sans" style="animation-delay:.6s">
+    <text x="130" y="88" text-anchor="middle" class="d mono">Oct 2024 – Jun 2025</text>
+    <text x="130" y="178" text-anchor="middle" class="t">USAM</text>
+    <text x="130" y="198" text-anchor="middle" class="r">Front-End Developer</text>
+    <text x="130" y="216" text-anchor="middle" class="r">part-time</text>
+  </g>
+
+  <!-- 2: Millennium -->
+  <circle class="node" style="animation-delay:.9s" cx="370" cy="135" r="9" fill="#1e3a5f" stroke="#f6b93b" stroke-width="2"/>
+  <g class="card sans" style="animation-delay:1.1s">
+    <text x="370" y="88" text-anchor="middle" class="d mono">Nov 2025 – Jan 2026</text>
+    <text x="370" y="178" text-anchor="middle" class="t">Millennium</text>
+    <text x="370" y="198" text-anchor="middle" class="r">Business Developer Intern</text>
+    <text x="370" y="216" text-anchor="middle" class="r">product &amp; business lens</text>
+  </g>
+
+  <!-- 3: Otel Spider -->
+  <circle class="ring" cx="610" cy="135" r="11" fill="none" stroke="#22d3ee" stroke-width="2"/>
+  <circle class="node" style="animation-delay:1.5s" cx="610" cy="135" r="11" fill="#22d3ee" stroke="#e0f2fe" stroke-width="2"/>
+  <g class="card sans" style="animation-delay:1.7s">
+    <text x="610" y="88" text-anchor="middle" class="d mono">Jan 2026 – now</text>
+    <text x="610" y="178" text-anchor="middle" class="t">Otel Spider</text>
+    <text x="610" y="198" text-anchor="middle" class="r">Front-End Developer Intern</text>
+    <text x="610" y="216" text-anchor="middle" class="r">hospitality web · ZayaBot dashboard</text>
+  </g>
+
+  <!-- 4: Cairo University -->
+  <circle class="ring" cx="850" cy="135" r="11" fill="none" stroke="#22d3ee" stroke-width="2" style="animation-delay:3.6s"/>
+  <circle class="node" style="animation-delay:2.1s" cx="850" cy="135" r="11" fill="#22d3ee" stroke="#e0f2fe" stroke-width="2"/>
+  <g class="card sans" style="animation-delay:2.3s">
+    <text x="850" y="88" text-anchor="middle" class="d mono">Feb 2026 – now</text>
+    <text x="850" y="178" text-anchor="middle" class="t">Cairo University</text>
+    <text x="850" y="198" text-anchor="middle" class="r">Web Design &amp; DB Lecturer</text>
+    <text x="850" y="216" text-anchor="middle" class="r">HTML · CSS · JS · SQL</text>
+  </g>
+
+  <g class="card sans" style="animation-delay:2.8s">
+    <circle cx="760" cy="250" r="4" fill="#22d3ee"/><text x="770" y="254" fill="#64748b" font-size="12">current</text>
+    <circle cx="840" cy="250" r="4" fill="#1e3a5f" stroke="#f6b93b"/><text x="850" y="254" fill="#64748b" font-size="12">previous</text>
+  </g>
+</svg>
