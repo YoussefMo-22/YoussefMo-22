@@ -1,6 +1,6 @@
 <!-- ══════════════════════════════════════════════════════════════
      Youssef Mohamed · Profile README
-     Brand: #22b4ee (neon cyan) · #F6B93B (gold) · #0A0F1E (night navy)
+     Brand: #22D3EE (neon cyan) · #F6B93B (gold) · #0A0F1E (night navy)
      ══════════════════════════════════════════════════════════════ -->
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22b4ee&center=true&vCenter=true&width=720&lines=I+turn+complex+requirements+into+intuitive+UIs;React+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind+%E2%80%A2+Redux+Toolkit;Bilingual+interfaces+%E2%80%94+English+%26+Arabic+RTL;Teaching+the+web+at+Cairo+University;Shipping+hospitality+tech+at+Otel+Spider" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=I+turn+complex+requirements+into+intuitive+UIs;React+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind+%E2%80%A2+Redux+Toolkit;Bilingual+interfaces+%E2%80%94+English+%26+Arabic+RTL;Teaching+the+web+at+Cairo+University;Shipping+hospitality+tech+at+Otel+Spider" alt="Typing intro" />
   </a>
 </p>
 
@@ -225,7 +225,7 @@ Dynamic hotel websites, reusable templates, API-driven features, dashboards and 
   <img width="49%" src="https://raw.githubusercontent.com/YoussefMo-22/YoussefMo-22/output/languages.svg" alt="Most used languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YoussefMo-22&hide_border=true&background=0a0f1e&ring=22b4ee&fire=f6b93b&currStreakLabel=f6b93b&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&stroke=1e293b" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=YoussefMo-22&hide_border=true&background=0a0f1e&ring=22d3ee&fire=f6b93b&currStreakLabel=f6b93b&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&stroke=1e293b" alt="GitHub streak" />
 </p>
 <p align="center">
   <img width="98%" src="https://raw.githubusercontent.com/YoussefMo-22/YoussefMo-22/output/activity.svg" alt="Contributions over the last 31 days" />
